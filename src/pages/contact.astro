@@ -1,0 +1,126 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../data/site';
+
+const description =
+  'Contact laisidata about a custom Apify Actor, an audit, Store packaging, or maintenance. Include your source, fields, and cadence for a useful first reply.';
+---
+
+<BaseLayout title="Contact" description={description}>
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Contact</p>
+      <h1>Tell us what you need to extract.</h1>
+      <p>
+        A useful first message includes the target source, the fields you need, how often the actor
+        should run, and what the data feeds into. We will reply with questions, a feasibility view,
+        and a suggested next step.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <article class="contact-card">
+          <span class="card-icon"><Icon name="mail" size={21} /></span>
+          <h2>Email</h2>
+          <p>Best for scope questions, sample datasets, and introductions.</p>
+          <a href={`mailto:${site.email}`}>
+            {site.email} <Icon name="arrow" size={16} />
+          </a>
+        </article>
+
+        <article class="contact-card">
+          <span class="card-icon"><Icon name="globe" size={21} /></span>
+          <h2>GitHub Issues</h2>
+          <p>
+            This site is public. Open an issue if you prefer a written thread or want to share
+            example URLs without email.
+          </p>
+          <a href={`${site.github}/issues`} target="_blank" rel="noreferrer">
+            Open an issue <Icon name="arrow" size={16} />
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--surface">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Before you write</p>
+        <h2>What makes a useful first message.</h2>
+        <p>
+          You do not need a formal brief. A few concrete details are enough for us to tell you
+          whether the source is viable and what the work would involve.
+        </p>
+      </div>
+
+      <div class="intake-grid">
+        <ul class="check-list">
+          <li><Icon name="check" size={16} /> The source and two or three example URLs</li>
+          <li><Icon name="check" size={16} /> The fields you need from each item</li>
+          <li><Icon name="check" size={16} /> How often the actor should run</li>
+        </ul>
+        <ul class="check-list">
+          <li><Icon name="check" size={16} /> Whether the data is public or requires authorized access</li>
+          <li><Icon name="check" size={16} /> Where the output goes next</li>
+          <li><Icon name="check" size={16} /> Any deadline or hard constraint</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Questions</p>
+        <h2>Common questions.</h2>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>Can you work on an actor someone else built?</summary>
+          <p>
+            Yes. We start with a review of the current behavior and code, then propose either a
+            targeted fix or a refactor. If the existing code is not worth salvaging, we will say so
+            before quoting a rewrite.
+          </p>
+        </details>
+        <details>
+          <summary>Do you publish actors to the Apify Store?</summary>
+          <p>
+            We can prepare the technical package and listing copy, including input descriptions,
+            defaults, and sample output. Store review and pricing decisions remain with you and
+            Apify.
+          </p>
+        </details>
+        <details>
+          <summary>Can you collect data behind a login?</summary>
+          <p>
+            Only where you have authorization to access the data and the source's terms allow the
+            use. We do not build actors that bypass access controls, paywalls, or anti-bot
+            protections.
+          </p>
+        </details>
+        <details>
+          <summary>Do you offer ongoing maintenance?</summary>
+          <p>
+            Yes, scoped per actor. Response windows, included changes, and escalation paths are
+            agreed in writing before support begins.
+          </p>
+        </details>
+        <details>
+          <summary>How does a project start?</summary>
+          <p>
+            Send the source and fields. If it looks viable, we schedule a short scoping conversation
+            and follow up with a written scope. The first conversation is about feasibility, not a
+            sales pitch.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

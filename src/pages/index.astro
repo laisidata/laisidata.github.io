@@ -1,0 +1,326 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import Cta from '../components/Cta.astro';
+
+const description =
+  'laisidata builds custom Apify Actors for teams that need dependable web data: typed input and output schemas, resilient crawlers, Store-ready packaging, and documented handover.';
+---
+
+<BaseLayout description={description}>
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow eyebrow--light">Apify Actor development</p>
+        <h1>Actors that hold up <em>in production.</em></h1>
+        <p class="hero-lede">
+          laisidata designs, builds, and maintains custom Apify Actors for teams that depend on
+          reliable web data. From input schema to Store-ready packaging, we handle the parts that
+          break after the first successful run.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="/contact/">
+            Discuss an actor <Icon name="arrow" size={18} />
+          </a>
+          <a class="btn btn-ghost-light" href="/services/">See what we do</a>
+        </div>
+        <p class="hero-note">
+          <span>Custom builds</span>
+          <i class="dot" aria-hidden="true"></i>
+          <span>Audits &amp; refactors</span>
+          <i class="dot" aria-hidden="true"></i>
+          <span>Store packaging</span>
+          <i class="dot" aria-hidden="true"></i>
+          <span>Maintenance</span>
+        </p>
+      </div>
+
+      <div class="spec-card" aria-label="Illustrative Apify Actor configuration and dataset item">
+        <div class="spec-top">
+          <span class="spec-file"><i class="spec-dot"></i> actor.json</span>
+          <span class="spec-tag">example</span>
+        </div>
+        <pre><code><span class="tok-punc">&#123;</span>
+  <span class="tok-key">"actorSpecification"</span><span class="tok-punc">:</span> <span class="tok-num">1</span><span class="tok-punc">,</span>
+  <span class="tok-key">"name"</span><span class="tok-punc">:</span> <span class="tok-str">"catalog-to-dataset"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"version"</span><span class="tok-punc">:</span> <span class="tok-str">"0.1"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"buildTag"</span><span class="tok-punc">:</span> <span class="tok-str">"latest"</span>
+<span class="tok-punc">&#125;</span></code></pre>
+
+        <div class="spec-divider"></div>
+
+        <div class="spec-top">
+          <span class="spec-file"><i class="spec-dot"></i> dataset item</span>
+          <span class="spec-tag">example</span>
+        </div>
+        <pre><code><span class="tok-punc">&#123;</span>
+  <span class="tok-key">"title"</span><span class="tok-punc">:</span> <span class="tok-str">"Example item"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"price"</span><span class="tok-punc">:</span> <span class="tok-num">49.00</span><span class="tok-punc">,</span>
+  <span class="tok-key">"inStock"</span><span class="tok-punc">:</span> <span class="tok-bool">true</span><span class="tok-punc">,</span>
+  <span class="tok-key">"sourceUrl"</span><span class="tok-punc">:</span> <span class="tok-str">"https://example.com/item/123"</span>
+<span class="tok-punc">&#125;</span></code></pre>
+
+        <div class="spec-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          schema validated · dataset ready
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">What we do</p>
+        <h2>Three ways we help.</h2>
+        <p>
+          Most engagements start with one source that matters and a team that needs it to work
+          every day. We build the actor, make it dependable, and document it so it can be owned.
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <article class="service-card">
+          <span class="card-index">01</span>
+          <span class="card-icon"><Icon name="code" size={21} /></span>
+          <h3>Build a new actor</h3>
+          <p>
+            A custom Apify Actor for a data source your team relies on. We start from the fields you
+            need and work backwards to a crawler that can run on a schedule without babysitting.
+          </p>
+          <a class="card-link" href="/services/#custom-actor-development">
+            Custom development <Icon name="arrow" size={16} />
+          </a>
+        </article>
+
+        <article class="service-card">
+          <span class="card-index">02</span>
+          <span class="card-icon"><Icon name="wrench" size={21} /></span>
+          <h3>Stabilize an existing actor</h3>
+          <p>
+            Code review and refactoring for actors that fail intermittently, time out, or return an
+            inconsistent dataset. We fix the failure modes and leave a maintainable codebase behind.
+          </p>
+          <a class="card-link" href="/services/#audit-refactor">
+            Audits &amp; refactors <Icon name="arrow" size={16} />
+          </a>
+        </article>
+
+        <article class="service-card">
+          <span class="card-index">03</span>
+          <span class="card-icon"><Icon name="package" size={21} /></span>
+          <h3>Ship it to the Store</h3>
+          <p>
+            Packaging, metadata, input descriptions, and publication checks for actors you want to
+            list publicly or share across an Apify workspace.
+          </p>
+          <a class="card-link" href="/services/#store-packaging">
+            Store packaging <Icon name="arrow" size={16} />
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow eyebrow--light">Engineering focus</p>
+        <h2>Built for how Apify actually runs.</h2>
+        <p>
+          An actor is more than a browser script. It is an input contract, a crawl strategy, a
+          dataset contract, and an operating surface. We work on all four.
+        </p>
+      </div>
+
+      <div class="cap-grid">
+        <article class="cap-item">
+          <Icon name="layers" size={22} />
+          <h3>Data contracts first</h3>
+          <p>
+            Input schema, dataset fields, types, empty states, and edge cases are agreed before the
+            crawler is written — not discovered after the first run.
+          </p>
+        </article>
+        <article class="cap-item">
+          <Icon name="activity" size={22} />
+          <h3>Resilient crawling</h3>
+          <p>
+            Request queues, concurrency limits, retries with backoff, session handling, and resumable
+            runs built on Apify SDK and Crawlee.
+          </p>
+        </article>
+        <article class="cap-item">
+          <Icon name="globe" size={22} />
+          <h3>JavaScript-heavy sources</h3>
+          <p>
+            Browser-based extraction with Playwright, render waits, pagination, and interaction flows
+            for content that only appears after load.
+          </p>
+        </article>
+        <article class="cap-item">
+          <Icon name="plug" size={22} />
+          <h3>Proxy &amp; rate strategy</h3>
+          <p>
+            Proxy configuration and request pacing scoped to public data, the target site's terms,
+            and the volume you actually need.
+          </p>
+        </article>
+        <article class="cap-item">
+          <Icon name="database" size={22} />
+          <h3>Data quality</h3>
+          <p>
+            Normalization, deduplication, validation, and deterministic field mapping so downstream
+            jobs receive the same shape on every run.
+          </p>
+        </article>
+        <article class="cap-item">
+          <Icon name="shield" size={22} />
+          <h3>Operability</h3>
+          <p>
+            Structured logs, classified errors, run summaries, and webhook or API hooks for monitoring
+            and downstream delivery.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split">
+      <div class="section-head">
+        <p class="eyebrow">Deliverables</p>
+        <h2>A finished actor, not a folder of scripts.</h2>
+        <p>
+          Every build is handed over with the files and documentation your team needs to run,
+          inspect, and maintain it. No hidden local setup. No undocumented output fields.
+        </p>
+      </div>
+
+      <div class="deliver-list">
+        <div class="deliver-item">
+          <Icon name="check" size={16} />
+          <div><strong>Actor source</strong><span>TypeScript or Python, structured for handover.</span></div>
+        </div>
+        <div class="deliver-item">
+          <Icon name="check" size={16} />
+          <div><strong>Apify packaging</strong><span>actor.json, Dockerfile, and clean build settings.</span></div>
+        </div>
+        <div class="deliver-item">
+          <Icon name="check" size={16} />
+          <div><strong>Input schema</strong><span>Descriptions, defaults, validation, and presets.</span></div>
+        </div>
+        <div class="deliver-item">
+          <Icon name="check" size={16} />
+          <div><strong>Dataset contract</strong><span>Field definitions plus a sample dataset.</span></div>
+        </div>
+        <div class="deliver-item">
+          <Icon name="check" size={16} />
+          <div><strong>README</strong><span>How to run it, what it returns, known constraints.</span></div>
+        </div>
+        <div class="deliver-item">
+          <Icon name="check" size={16} />
+          <div><strong>Test runs</strong><span>Normal, empty, and partial-result scenarios.</span></div>
+        </div>
+        <div class="deliver-item">
+          <Icon name="check" size={16} />
+          <div><strong>Handover</strong><span>Walkthrough of deployment and maintenance points.</span></div>
+        </div>
+        <div class="deliver-item">
+          <Icon name="check" size={16} />
+          <div><strong>Optional care plan</strong><span>Monitoring and updates after launch.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--surface">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Working together</p>
+        <h2>A predictable path from source to dataset.</h2>
+        <p>
+          We keep the scope written, the prototype small, and the handover explicit. You always know
+          what is being built and what will be delivered.
+        </p>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-card">
+          <span class="process-num">01</span>
+          <h3>Scope</h3>
+          <p>
+            We turn the source, fields, volume, and cadence into a written definition with acceptance
+            criteria.
+          </p>
+        </article>
+        <article class="process-card">
+          <span class="process-num">02</span>
+          <h3>Prove</h3>
+          <p>
+            A small extraction spike against the real source confirms the data is reachable and the
+            fields are present.
+          </p>
+        </article>
+        <article class="process-card">
+          <span class="process-num">03</span>
+          <h3>Build</h3>
+          <p>
+            The production actor: input schema, crawler, normalization, retries, tests, and packaging.
+          </p>
+        </article>
+        <article class="process-card">
+          <span class="process-num">04</span>
+          <h3>Operate</h3>
+          <p>
+            Deployment, documentation, and an optional maintenance plan for layout or selector
+            changes.
+          </p>
+        </article>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn btn-outline" href="/process/">
+          See the full process <Icon name="arrow" size={17} />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="fit">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Scope check</p>
+        <h2>Is this a fit?</h2>
+        <p>
+          We would rather qualify early than sell a project that should not exist. This is the kind
+          of work we do well — and the kind we turn down.
+        </p>
+      </div>
+
+      <div class="fit-grid">
+        <article class="fit-card fit-card--yes">
+          <h3><Icon name="check" size={19} /> Good fit</h3>
+          <ul class="fit-list">
+            <li><Icon name="check" size={15} /> You need structured data from a specific public source, repeatedly.</li>
+            <li><Icon name="check" size={15} /> The output fields and downstream use are already understood.</li>
+            <li><Icon name="check" size={15} /> The actor will live in your Apify workspace or a public Store listing.</li>
+            <li><Icon name="check" size={15} /> You want a documented codebase someone can maintain.</li>
+          </ul>
+        </article>
+
+        <article class="fit-card fit-card--no">
+          <h3><Icon name="x" size={19} /> Probably not a fit</h3>
+          <ul class="fit-list">
+            <li><Icon name="x" size={15} /> You need a single one-off export of a few hundred rows.</li>
+            <li><Icon name="x" size={15} /> The source is behind a login, paywall, or access control you are not authorized to use.</li>
+            <li><Icon name="x" size={15} /> The goal is to bypass anti-bot protections against the site's terms.</li>
+            <li><Icon name="x" size={15} /> You need a general-purpose scraping platform rather than one well-defined actor.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <Cta />
+</BaseLayout>

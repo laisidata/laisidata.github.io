@@ -1,8 +1,6 @@
-# *.js linguist-language=GoLang
-# *.css linguist-language=GoLang
-# *.html linguist-language=GoLang
-# *.py linguist-language=GoLang
+# Normalize text files to LF
+* text=auto eol=lf
 
-
-# Auto detect text files and perform LF normalization
-* text=auto
+# Assets
+*.svg text
+*.woff2 binary

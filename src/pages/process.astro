@@ -1,0 +1,191 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import Cta from '../components/Cta.astro';
+
+const description =
+  'How laisidata runs Apify Actor projects: written scope, a real-source prototype, a hardened build, and an explicit handover.';
+---
+
+<BaseLayout title="Process" description={description}>
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Process</p>
+      <h1>A predictable path from source to dataset.</h1>
+      <p>
+        We keep scopes written, prototypes small, and handovers explicit. Each phase ends with
+        something you can inspect, so there are no long stretches of invisible work.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/contact/">
+          Start with a source <Icon name="arrow" size={18} />
+        </a>
+        <a class="btn btn-outline" href="/services/">Review services</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="timeline-num">01</span>
+          <div class="timeline-main">
+            <h2>Scope &amp; feasibility</h2>
+            <p>
+              We start with the source and the decisions around it: which pages, which fields, how
+              often, and what counts as a correct record. We check whether the source is publicly
+              accessible and identify anything that could block the work before it becomes a build
+              problem.
+            </p>
+          </div>
+          <div class="timeline-side">
+            <p class="label-small">What you get</p>
+            <ul class="check-list">
+              <li><Icon name="check" size={15} /> Source and field specification</li>
+              <li><Icon name="check" size={15} /> Volume, cadence, and freshness requirements</li>
+              <li><Icon name="check" size={15} /> Acceptance criteria</li>
+              <li><Icon name="check" size={15} /> Written scope and estimate</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-num">02</span>
+          <div class="timeline-main">
+            <h2>Prototype</h2>
+            <p>
+              A small extraction spike runs against the real source. The goal is not a polished actor
+              yet; it is evidence that the fields exist, that pagination can be followed, and that
+              the output can be shaped reliably. If the source is not viable, we say so here.
+            </p>
+          </div>
+          <div class="timeline-side">
+            <p class="label-small">What you get</p>
+            <ul class="check-list">
+              <li><Icon name="check" size={15} /> Sample dataset from the real source</li>
+              <li><Icon name="check" size={15} /> Notes on rendering, pagination, and constraints</li>
+              <li><Icon name="check" size={15} /> Go / no-go recommendation</li>
+              <li><Icon name="check" size={15} /> Revised scope if the source requires it</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-num">03</span>
+          <div class="timeline-main">
+            <h2>Build &amp; harden</h2>
+            <p>
+              We build the production actor around the agreed contract: input schema, request
+              strategy, normalization, deduplication, retries, and error classes. Then we harden it
+              against empty pages, partial results, rate limits, and repeated runs.
+            </p>
+          </div>
+          <div class="timeline-side">
+            <p class="label-small">What you get</p>
+            <ul class="check-list">
+              <li><Icon name="check" size={15} /> Actor source and Apify packaging</li>
+              <li><Icon name="check" size={15} /> Input and dataset schemas</li>
+              <li><Icon name="check" size={15} /> Test runs and sample output</li>
+              <li><Icon name="check" size={15} /> README and operating notes</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-num">04</span>
+          <div class="timeline-main">
+            <h2>Handover &amp; maintain</h2>
+            <p>
+              We deploy to your Apify account, walk through the code and operating model, and answer
+              the questions that come up after the first real runs. If you want ongoing care, we move
+              into a maintenance plan with a defined scope.
+            </p>
+          </div>
+          <div class="timeline-side">
+            <p class="label-small">What you get</p>
+            <ul class="check-list">
+              <li><Icon name="check" size={15} /> Deployment on your Apify account</li>
+              <li><Icon name="check" size={15} /> Handover walkthrough</li>
+              <li><Icon name="check" size={15} /> Repository access and documentation</li>
+              <li><Icon name="check" size={15} /> Optional maintenance plan</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--surface">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Project inputs</p>
+        <h2>What we need from you.</h2>
+        <p>
+          You do not need a formal specification to start. A short message with the source and the
+          fields you need is enough for a first conversation. These details help us scope accurately.
+        </p>
+      </div>
+
+      <div class="intake-grid">
+        <ul class="check-list">
+          <li><Icon name="check" size={16} /> Target source or sources, with example URLs</li>
+          <li><Icon name="check" size={16} /> The fields you need, with types or examples</li>
+          <li><Icon name="check" size={16} /> Whether the data is public or requires authorized access</li>
+          <li><Icon name="check" size={16} /> Expected volume, frequency, and freshness</li>
+        </ul>
+        <ul class="check-list">
+          <li><Icon name="check" size={16} /> Where the dataset goes next</li>
+          <li><Icon name="check" size={16} /> Any hard constraints on schema, naming, or delivery</li>
+          <li><Icon name="check" size={16} /> A sample of the output you expect</li>
+          <li><Icon name="check" size={16} /> Who owns and operates the actor after launch</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Working together</p>
+        <h2>Clear communication, without ceremony.</h2>
+        <p>
+          Most of the work happens in a shared repository and written updates. That keeps the
+          decisions visible and makes the handover a formality rather than a separate project.
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <article class="service-card">
+          <span class="card-icon"><Icon name="clock" size={21} /></span>
+          <h3>Async by default</h3>
+          <p>
+            Updates, questions, and decisions happen in writing. Calls are used when a decision needs
+            discussion, not for status reports.
+          </p>
+        </article>
+        <article class="service-card">
+          <span class="card-icon"><Icon name="file" size={21} /></span>
+          <h3>Decisions are recorded</h3>
+          <p>
+            Scope changes, assumptions, and open risks are written down. If something changes the
+            output contract, it is agreed before implementation.
+          </p>
+        </article>
+        <article class="service-card">
+          <span class="card-icon"><Icon name="shield" size={21} /></span>
+          <h3>Clear stopping points</h3>
+          <p>
+            Each phase has a deliverable you can review. If the source is not viable, we stop at the
+            prototype instead of forcing a build.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <Cta
+    title="Ready to scope a source?"
+    body="Send the source, the fields you need, and the cadence. We will reply with feasibility questions and a written next step."
+  />
+</BaseLayout>

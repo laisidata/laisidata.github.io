@@ -1,15 +1,19 @@
-pids
-logs
-node_modules
-npm-debug.log
-coverage/
-run
-dist
+# build output
+dist/
+.astro/
+
+# dependencies
+node_modules/
+.pnpm-store/
+
+# local environment
+.env
+.env.*
+!.env.example
+
+# editor / OS
 .DS_Store
-.nyc_output
-.basement
-config.local.js
-basement_dist
-/.vscode
-.hugo_build.lock
-public/
+.idea/
+.vscode/
+*.log
+.trae/

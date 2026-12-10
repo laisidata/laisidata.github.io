@@ -1,0 +1,28 @@
+---
+import Icon from './Icon.astro';
+
+interface Props {
+  title?: string;
+  body?: string;
+}
+const {
+  title = 'Have an actor in mind?',
+  body = 'Send the source, the fields you need, and how often the data should run. We will reply with feasibility questions and a suggested scope.',
+} = Astro.props;
+---
+
+<section class="cta-band">
+  <div class="container cta-inner">
+    <div>
+      <p class="eyebrow eyebrow--light">Next step</p>
+      <h2>{title}</h2>
+      <p>{body}</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-accent" href="/contact/">
+        Start a conversation <Icon name="arrow" size={18} />
+      </a>
+      <a class="btn btn-ghost-light" href="/services/">Review services</a>
+    </div>
+  </div>
+</section>

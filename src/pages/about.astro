@@ -1,0 +1,135 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import Cta from '../components/Cta.astro';
+
+const description =
+  'laisidata is an independent studio focused on Apify Actor development, crawler reliability, dataset contracts, and long-term maintenance.';
+---
+
+<BaseLayout title="About" description={description}>
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">About laisidata</p>
+      <h1>A focused studio for Apify work.</h1>
+      <p>
+        laisidata is an independent development studio that builds and maintains Apify Actors. We
+        work on the narrow problem of turning public web sources into dependable, structured datasets
+        on the Apify platform.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container about-grid">
+      <div class="prose">
+        <p>
+          Rather than general web development, we stay close to the Actor lifecycle: input design,
+          crawler architecture, dataset contracts, Store packaging, and maintenance.
+        </p>
+        <p>
+          Actors fail in specific ways. Selectors change. Sessions expire. Pages render late. Runs
+          time out. Datasets drift. We spend our time on those problems, which is why we focus instead
+          of taking every web project that comes in.
+        </p>
+        <p>
+          We prefer a small, inspectable scope over a large promise. If a source cannot be extracted
+          within its terms, or the expected output cannot be made stable, we say so before a build
+          starts.
+        </p>
+        <p>
+          Engagements are written, deliverables are explicit, and the code is handed over with the
+          context needed to maintain it.
+        </p>
+      </div>
+
+      <div class="principle-list">
+        <article class="principle">
+          <h3>Write for the next maintainer</h3>
+          <p>
+            Readable modules, typed data shapes, and comments only where the logic is not obvious.
+            The person who inherits the actor should not need a call to understand it.
+          </p>
+        </article>
+        <article class="principle">
+          <h3>Make failure visible</h3>
+          <p>
+            Classified errors, structured logs, and run summaries instead of silent retries. When a
+            source changes, you should be able to see where the run stopped.
+          </p>
+        </article>
+        <article class="principle">
+          <h3>Respect the source</h3>
+          <p>
+            Public data, site terms, and rate limits are part of scoping, not an afterthought. We do
+            not build actors to bypass access controls or anti-bot protections.
+          </p>
+        </article>
+        <article class="principle">
+          <h3>Scope honestly</h3>
+          <p>
+            A no-go at the prototype stage is cheaper than a build that cannot deliver the dataset.
+            We would rather lose a project than hide a known constraint.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--surface">
+    <div class="container split">
+      <div class="section-head">
+        <p class="eyebrow">Tooling</p>
+        <h2>The stack we use.</h2>
+        <p>
+          We choose tools that fit the source and the maintenance plan, not a preferred framework.
+          Most actors use the Apify SDK with Crawlee; browser-heavy sources use Playwright or
+          Puppeteer.
+        </p>
+        <div class="stack">
+          <span>TypeScript</span>
+          <span>JavaScript</span>
+          <span>Python</span>
+          <span>Apify SDK</span>
+          <span>Crawlee</span>
+          <span>Playwright</span>
+          <span>Puppeteer</span>
+          <span>Docker</span>
+          <span>GitHub Actions</span>
+          <span>Apify API</span>
+          <span>Webhooks</span>
+          <span>REST APIs</span>
+        </div>
+      </div>
+
+      <div class="principle-list">
+        <article class="principle">
+          <h3>Remote and written</h3>
+          <p>
+            We work with teams through a shared repository and written updates. You do not need to be
+            in the same time zone to know what is happening.
+          </p>
+        </article>
+        <article class="principle">
+          <h3>One clear owner</h3>
+          <p>
+            The person who scopes the work is involved in building it. There is no handoff to an
+            anonymous delivery team after the contract is signed.
+          </p>
+        </article>
+        <article class="principle">
+          <h3>Built to be handed over</h3>
+          <p>
+            Documentation, repository access, and a walkthrough are part of the deliverable. You are
+            not locked in to keep the actor running.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <Cta
+    title="Want to talk through a source?"
+    body="Tell us what you need to extract and how the dataset will be used. We will give you an honest read on feasibility before any build starts."
+  />
+</BaseLayout>

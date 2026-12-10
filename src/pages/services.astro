@@ -1,0 +1,250 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import Cta from '../components/Cta.astro';
+
+const description =
+  'Apify Actor services from laisidata: custom development, audits and refactors, Store packaging, maintenance, and data delivery integrations.';
+---
+
+<BaseLayout title="Services" description={description}>
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Services</p>
+      <h1>From first prototype to a maintained actor.</h1>
+      <p>
+        We work across the Apify Actor lifecycle: designing the input and output contracts,
+        building the crawler, packaging it for the platform, and keeping it healthy after launch.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/contact/">
+          Discuss your source <Icon name="arrow" size={18} />
+        </a>
+        <a class="btn btn-outline" href="/process/">See how we work</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div id="custom-actor-development" class="service-block">
+        <div>
+          <p class="service-id">01 / Custom development</p>
+          <h2>Build a new actor</h2>
+          <p>
+            End-to-end development of a new Apify Actor. We define the data contract first, prove
+            the extraction path on a small sample, then build the production crawler with pagination,
+            retries, and a stable dataset schema.
+          </p>
+          <p>
+            The result is an actor your team can run on a schedule, inspect when something changes,
+            and hand to another developer without a verbal walkthrough.
+          </p>
+          <div class="service-meta">
+            <span class="pill">Actors from scratch</span>
+            <span class="pill">TypeScript or Python</span>
+            <span class="pill">Platform-ready</span>
+          </div>
+        </div>
+        <div>
+          <p class="label-small">Typical deliverables</p>
+          <ul class="check-list">
+            <li><Icon name="check" size={16} /> Written scope and field definitions</li>
+            <li><Icon name="check" size={16} /> Actor source organized for handover</li>
+            <li><Icon name="check" size={16} /> Input schema with defaults and validation</li>
+            <li><Icon name="check" size={16} /> Dataset schema plus sample output</li>
+            <li><Icon name="check" size={16} /> README, run notes, and known constraints</li>
+            <li><Icon name="check" size={16} /> Local and Apify platform test runs</li>
+          </ul>
+          <div class="note">
+            Useful when you have a source and a recurring data need, but no actor or maintainable
+            extraction code.
+          </div>
+        </div>
+      </div>
+
+      <div id="audit-refactor" class="service-block">
+        <div>
+          <p class="service-id">02 / Audit &amp; refactor</p>
+          <h2>Stabilize an existing actor</h2>
+          <p>
+            For actors that run but cannot be trusted. We review the code, run behavior, dataset
+            consistency, and cost drivers, then fix what matters in priority order.
+          </p>
+          <p>
+            The work can be a focused review with written findings, a targeted repair, or a larger
+            refactor when the current structure is the source of the failures.
+          </p>
+          <div class="service-meta">
+            <span class="pill">Code review</span>
+            <span class="pill">Failure analysis</span>
+            <span class="pill">Targeted rewrite</span>
+          </div>
+        </div>
+        <div>
+          <p class="label-small">Typical deliverables</p>
+          <ul class="check-list">
+            <li><Icon name="check" size={16} /> Written findings and prioritized fix list</li>
+            <li><Icon name="check" size={16} /> Refactored actor for the agreed scope</li>
+            <li><Icon name="check" size={16} /> Regression runs against representative inputs</li>
+            <li><Icon name="check" size={16} /> Updated schema, README, and run notes</li>
+            <li><Icon name="check" size={16} /> Notes on remaining operational risks</li>
+          </ul>
+          <div class="note">
+            Useful when runs fail intermittently, Apify usage is creeping up, output fields drift,
+            or the original developer is no longer available.
+          </div>
+        </div>
+      </div>
+
+      <div id="store-packaging" class="service-block">
+        <div>
+          <p class="service-id">03 / Store packaging</p>
+          <h2>Prepare an actor for the Apify Store</h2>
+          <p>
+            Technical and editorial packaging for actors you want to list publicly. We align the
+            actor with Store requirements and make the listing understandable to someone who has
+            never seen your input.
+          </p>
+          <p>
+            That includes the parts users judge before the first run: input descriptions, defaults,
+            example output, and a README that explains what the actor does and where it stops.
+          </p>
+          <div class="service-meta">
+            <span class="pill">Store requirements</span>
+            <span class="pill">Listing copy</span>
+            <span class="pill">Publication checklist</span>
+          </div>
+        </div>
+        <div>
+          <p class="label-small">Typical deliverables</p>
+          <ul class="check-list">
+            <li><Icon name="check" size={16} /> Store-ready actor metadata</li>
+            <li><Icon name="check" size={16} /> Input schema descriptions, defaults, and presets</li>
+            <li><Icon name="check" size={16} /> README and English listing copy</li>
+            <li><Icon name="check" size={16} /> Run examples and sample dataset</li>
+            <li><Icon name="check" size={16} /> Pricing configuration guidance</li>
+            <li><Icon name="check" size={16} /> Publication checklist</li>
+          </ul>
+          <div class="note">
+            Store review and pricing decisions remain with you and Apify. We prepare the technical
+            package; we do not guarantee listing approval.
+          </div>
+        </div>
+      </div>
+
+      <div id="maintenance" class="service-block">
+        <div>
+          <p class="service-id">04 / Maintenance</p>
+          <h2>Keep a production actor healthy</h2>
+          <p>
+            Ongoing care for actors already in use. Selectors change, layouts shift, dependencies
+            age, and runs fail. We keep the actor working and the dataset predictable.
+          </p>
+          <p>
+            Maintenance is scoped per actor, so you are not paying for a vague support retainer that
+            never gets used.
+          </p>
+          <div class="service-meta">
+            <span class="pill">Monitoring</span>
+            <span class="pill">Selector updates</span>
+            <span class="pill">Dependency upkeep</span>
+          </div>
+        </div>
+        <div>
+          <p class="label-small">Typical deliverables</p>
+          <ul class="check-list">
+            <li><Icon name="check" size={16} /> Agreed maintenance scope per actor</li>
+            <li><Icon name="check" size={16} /> Monitoring of failed or degraded runs</li>
+            <li><Icon name="check" size={16} /> Selector and layout fixes</li>
+            <li><Icon name="check" size={16} /> Dependency and Apify SDK updates</li>
+            <li><Icon name="check" size={16} /> Regression runs after each change</li>
+            <li><Icon name="check" size={16} /> Periodic summary of changes and risks</li>
+          </ul>
+          <div class="note">
+            Response windows, included changes, and escalation paths are agreed in writing before
+            support begins.
+          </div>
+        </div>
+      </div>
+
+      <div id="data-delivery" class="service-block">
+        <div>
+          <p class="service-id">05 / Data delivery</p>
+          <h2>Connect output to the systems that use it</h2>
+          <p>
+            An actor is only useful if its dataset reaches the people and systems that need it. We
+            set up schedules and delivery paths so output arrives where your team works, not just in
+            the Apify console.
+          </p>
+          <p>
+            We also document the failure path, because delivery jobs fail differently from crawlers
+            and should be diagnosable without guesswork.
+          </p>
+          <div class="service-meta">
+            <span class="pill">Schedules</span>
+            <span class="pill">Webhooks &amp; API</span>
+            <span class="pill">Exports</span>
+          </div>
+        </div>
+        <div>
+          <p class="label-small">Typical deliverables</p>
+          <ul class="check-list">
+            <li><Icon name="check" size={16} /> Schedule configuration and run cadence</li>
+            <li><Icon name="check" size={16} /> Webhook or API handoff</li>
+            <li><Icon name="check" size={16} /> Export to storage, a database, or a downstream tool</li>
+            <li><Icon name="check" size={16} /> Field mapping for the receiving system</li>
+            <li><Icon name="check" size={16} /> Failure notification and retry notes</li>
+            <li><Icon name="check" size={16} /> Delivery runbook</li>
+          </ul>
+          <div class="note">
+            Third-party integration costs and account access stay with you. We document the setup
+            and the failure path.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--surface">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Engagement models</p>
+        <h2>Three ways to start.</h2>
+        <p>
+          Every engagement begins with a short feasibility conversation and a written scope. We do
+          not begin open-ended hourly work without a defined outcome.
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <article class="service-card">
+          <span class="card-icon"><Icon name="file" size={21} /></span>
+          <h3>Fixed-scope build</h3>
+          <p>
+            A written scope, milestones, and acceptance criteria. Best for a new actor with a clear
+            source and a defined output.
+          </p>
+        </article>
+        <article class="service-card">
+          <span class="card-icon"><Icon name="activity" size={21} /></span>
+          <h3>Time-boxed audit</h3>
+          <p>
+            A focused review and written findings for an existing actor. Repairs can be handled as a
+            follow-on build once the issues are ranked.
+          </p>
+        </article>
+        <article class="service-card">
+          <span class="card-icon"><Icon name="refresh" size={21} /></span>
+          <h3>Maintenance plan</h3>
+          <p>
+            A monthly scope per actor for monitoring, fixes, and small source changes, with a clear
+            record of what was changed.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <Cta />
+</BaseLayout>
