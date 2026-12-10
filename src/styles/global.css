@@ -347,6 +347,67 @@ p {
   margin-left: auto;
 }
 
+.section-head .check-list {
+  margin-top: 22px;
+}
+
+.product-panel {
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #fbfcfe;
+  box-shadow: var(--shadow-sm);
+}
+
+.product-panel-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.product-panel-head .label-small {
+  margin-bottom: 2px;
+}
+
+.product-panel-head h3 {
+  margin: 0;
+  font-size: 1.22rem;
+  font-weight: 680;
+  letter-spacing: -0.02em;
+}
+
+.fact-list {
+  display: grid;
+  margin: 0;
+  border-top: 1px solid var(--line);
+}
+
+.fact-list > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.fact-list dt {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.fact-list dd {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-align: right;
+}
+
+.product-panel .card-link {
+  margin-top: 16px;
+  padding-top: 0;
+}
+
 .eyebrow {
   display: inline-flex;
   align-items: center;
@@ -422,7 +483,8 @@ p {
   grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
   gap: clamp(40px, 6vw, 84px);
   align-items: center;
-  padding: clamp(72px, 9vw, 118px) 0 clamp(64px, 7vw, 102px);
+  padding-top: clamp(72px, 9vw, 118px);
+  padding-bottom: clamp(64px, 7vw, 102px);
 }
 
 .hero-copy,
@@ -592,6 +654,17 @@ p {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
+}
+
+.card-grid--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.spec-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
 }
 
 .service-card {
@@ -891,7 +964,8 @@ p {
   align-items: center;
   justify-content: space-between;
   gap: 40px;
-  padding: clamp(48px, 6vw, 72px) 0;
+  padding-top: clamp(48px, 6vw, 72px);
+  padding-bottom: clamp(48px, 6vw, 72px);
 }
 
 .cta-inner h2 {
@@ -1118,6 +1192,15 @@ p {
   line-height: 1.75;
 }
 
+.prose a {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.prose a:hover {
+  color: var(--accent-dark);
+}
+
 .prose p:last-child {
   margin-bottom: 0;
 }
@@ -1260,6 +1343,15 @@ p {
   margin: 0 0 20px;
   color: var(--muted);
   line-height: 1.7;
+}
+
+.faq details p a {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.faq details p a:hover {
+  color: var(--accent-dark);
 }
 
 /* =========================================================
@@ -1428,6 +1520,10 @@ p {
   .split,
   .about-grid,
   .service-block {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .spec-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 

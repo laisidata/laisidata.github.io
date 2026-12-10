@@ -1,13 +1,14 @@
 export const site = {
   name: 'laisidata',
   url: 'https://laisidata.github.io',
-  title: 'laisidata — Apify Actor development',
+  title: 'laisidata — Web scraping & Apify Actors',
   description:
-    'laisidata designs, builds, and maintains custom Apify Actors: reliable crawlers, clean datasets, Store-ready packaging, and documented handover.',
-  // Placeholder: replace with the real business address before launch.
+    'laisidata builds web scrapers and publishes public Apify Actors, including Amazon Reviews Scraper. Custom scraping, audits, Store packaging, and maintenance.',
+  // Public contact address; update here if it changes.
   email: 'laisidata@outlook.com',
   github: 'https://github.com/laisidata/laisidata.github.io',
   nav: [
+    { label: 'Products', href: '/products/' },
     { label: 'Services', href: '/services/' },
     { label: 'Process', href: '/process/' },
     { label: 'About', href: '/about/' },

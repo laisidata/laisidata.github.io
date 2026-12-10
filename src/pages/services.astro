@@ -4,23 +4,23 @@ import Icon from '../components/Icon.astro';
 import Cta from '../components/Cta.astro';
 
 const description =
-  'Apify Actor services from laisidata: custom development, audits and refactors, Store packaging, maintenance, and data delivery integrations.';
+  'Web scraping and Apify Actor services from laisidata: custom scrapers, audits and refactors, Store packaging, maintenance, and data delivery integrations.';
 ---
 
 <BaseLayout title="Services" description={description}>
   <section class="page-hero">
     <div class="container">
       <p class="eyebrow">Services</p>
-      <h1>From first prototype to a maintained actor.</h1>
+      <h1>Custom scrapers, from first prototype to production.</h1>
       <p>
-        We work across the Apify Actor lifecycle: designing the input and output contracts,
-        building the crawler, packaging it for the platform, and keeping it healthy after launch.
+        We build custom web scrapers, package them as Apify Actors, and maintain the ones already in
+        production. Our own public products on the Apify Store keep us close to the platform.
       </p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="/contact/">
-          Discuss your source <Icon name="arrow" size={18} />
+          Discuss a scraper <Icon name="arrow" size={18} />
         </a>
-        <a class="btn btn-outline" href="/process/">See how we work</a>
+        <a class="btn btn-outline" href="/products/">See our products</a>
       </div>
     </div>
   </section>
@@ -30,34 +30,34 @@ const description =
       <div id="custom-actor-development" class="service-block">
         <div>
           <p class="service-id">01 / Custom development</p>
-          <h2>Build a new actor</h2>
+          <h2>Build a custom scraper</h2>
           <p>
-            End-to-end development of a new Apify Actor. We define the data contract first, prove
-            the extraction path on a small sample, then build the production crawler with pagination,
-            retries, and a stable dataset schema.
+            End-to-end development of a custom web scraper, packaged as an Apify Actor. We define
+            the data contract first, prove the extraction path on a small sample, then build the
+            production scraper with pagination, retries, and a stable dataset schema.
           </p>
           <p>
-            The result is an actor your team can run on a schedule, inspect when something changes,
-            and hand to another developer without a verbal walkthrough.
+            The result can run in your Apify workspace or be prepared for a public Store listing,
+            and can be inspected or handed to another developer without a verbal walkthrough.
           </p>
           <div class="service-meta">
-            <span class="pill">Actors from scratch</span>
+            <span class="pill">Scrapers from scratch</span>
             <span class="pill">TypeScript or Python</span>
-            <span class="pill">Platform-ready</span>
+            <span class="pill">Apify-ready</span>
           </div>
         </div>
         <div>
           <p class="label-small">Typical deliverables</p>
           <ul class="check-list">
             <li><Icon name="check" size={16} /> Written scope and field definitions</li>
-            <li><Icon name="check" size={16} /> Actor source organized for handover</li>
+            <li><Icon name="check" size={16} /> Scraper source organized for handover</li>
             <li><Icon name="check" size={16} /> Input schema with defaults and validation</li>
             <li><Icon name="check" size={16} /> Dataset schema plus sample output</li>
             <li><Icon name="check" size={16} /> README, run notes, and known constraints</li>
             <li><Icon name="check" size={16} /> Local and Apify platform test runs</li>
           </ul>
           <div class="note">
-            Useful when you have a source and a recurring data need, but no actor or maintainable
+            Useful when you have a source and a recurring data need, but no scraper or maintainable
             extraction code.
           </div>
         </div>
@@ -66,9 +66,9 @@ const description =
       <div id="audit-refactor" class="service-block">
         <div>
           <p class="service-id">02 / Audit &amp; refactor</p>
-          <h2>Stabilize an existing actor</h2>
+          <h2>Stabilize an existing scraper</h2>
           <p>
-            For actors that run but cannot be trusted. We review the code, run behavior, dataset
+            For scrapers that run but cannot be trusted. We review the code, run behavior, dataset
             consistency, and cost drivers, then fix what matters in priority order.
           </p>
           <p>
@@ -85,7 +85,7 @@ const description =
           <p class="label-small">Typical deliverables</p>
           <ul class="check-list">
             <li><Icon name="check" size={16} /> Written findings and prioritized fix list</li>
-            <li><Icon name="check" size={16} /> Refactored actor for the agreed scope</li>
+            <li><Icon name="check" size={16} /> Refactored scraper for the agreed scope</li>
             <li><Icon name="check" size={16} /> Regression runs against representative inputs</li>
             <li><Icon name="check" size={16} /> Updated schema, README, and run notes</li>
             <li><Icon name="check" size={16} /> Notes on remaining operational risks</li>
@@ -100,15 +100,19 @@ const description =
       <div id="store-packaging" class="service-block">
         <div>
           <p class="service-id">03 / Store packaging</p>
-          <h2>Prepare an actor for the Apify Store</h2>
+          <h2>Prepare a scraper for the Apify Store</h2>
           <p>
-            Technical and editorial packaging for actors you want to list publicly. We align the
-            actor with Store requirements and make the listing understandable to someone who has
+            Technical and editorial packaging for scrapers you want to list publicly. We align the
+            scraper with Store requirements and make the listing understandable to someone who has
             never seen your input.
           </p>
           <p>
             That includes the parts users judge before the first run: input descriptions, defaults,
-            example output, and a README that explains what the actor does and where it stops.
+            example output, and a README that explains what the scraper does and where it stops.
+          </p>
+          <p>
+            We maintain our own public actor on the Apify Store, so the packaging and review process
+            is familiar ground.
           </p>
           <div class="service-meta">
             <span class="pill">Store requirements</span>
@@ -136,14 +140,14 @@ const description =
       <div id="maintenance" class="service-block">
         <div>
           <p class="service-id">04 / Maintenance</p>
-          <h2>Keep a production actor healthy</h2>
+          <h2>Keep a production scraper healthy</h2>
           <p>
-            Ongoing care for actors already in use. Selectors change, layouts shift, dependencies
-            age, and runs fail. We keep the actor working and the dataset predictable.
+            Ongoing care for scrapers already in use. Selectors change, layouts shift, dependencies
+            age, and runs fail. We keep the scraper working and the dataset predictable.
           </p>
           <p>
-            Maintenance is scoped per actor, so you are not paying for a vague support retainer that
-            never gets used.
+            Maintenance is scoped per scraper, so you are not paying for a vague support retainer
+            that never gets used.
           </p>
           <div class="service-meta">
             <span class="pill">Monitoring</span>
@@ -154,7 +158,7 @@ const description =
         <div>
           <p class="label-small">Typical deliverables</p>
           <ul class="check-list">
-            <li><Icon name="check" size={16} /> Agreed maintenance scope per actor</li>
+            <li><Icon name="check" size={16} /> Agreed maintenance scope per scraper</li>
             <li><Icon name="check" size={16} /> Monitoring of failed or degraded runs</li>
             <li><Icon name="check" size={16} /> Selector and layout fixes</li>
             <li><Icon name="check" size={16} /> Dependency and Apify SDK updates</li>
@@ -173,7 +177,7 @@ const description =
           <p class="service-id">05 / Data delivery</p>
           <h2>Connect output to the systems that use it</h2>
           <p>
-            An actor is only useful if its dataset reaches the people and systems that need it. We
+            A scraper is only useful if its dataset reaches the people and systems that need it. We
             set up schedules and delivery paths so output arrives where your team works, not just in
             the Apify console.
           </p>
@@ -222,7 +226,7 @@ const description =
           <span class="card-icon"><Icon name="file" size={21} /></span>
           <h3>Fixed-scope build</h3>
           <p>
-            A written scope, milestones, and acceptance criteria. Best for a new actor with a clear
+            A written scope, milestones, and acceptance criteria. Best for a new scraper with a clear
             source and a defined output.
           </p>
         </article>
@@ -230,16 +234,16 @@ const description =
           <span class="card-icon"><Icon name="activity" size={21} /></span>
           <h3>Time-boxed audit</h3>
           <p>
-            A focused review and written findings for an existing actor. Repairs can be handled as a
-            follow-on build once the issues are ranked.
+            A focused review and written findings for an existing scraper. Repairs can be handled as
+            a follow-on build once the issues are ranked.
           </p>
         </article>
         <article class="service-card">
           <span class="card-icon"><Icon name="refresh" size={21} /></span>
           <h3>Maintenance plan</h3>
           <p>
-            A monthly scope per actor for monitoring, fixes, and small source changes, with a clear
-            record of what was changed.
+            A monthly scope per scraper for monitoring, fixes, and small source changes, with a
+            clear record of what was changed.
           </p>
         </article>
       </div>

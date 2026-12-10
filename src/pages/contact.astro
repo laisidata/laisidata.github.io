@@ -4,7 +4,7 @@ import Icon from '../components/Icon.astro';
 import { site } from '../data/site';
 
 const description =
-  'Contact laisidata about a custom Apify Actor, an audit, Store packaging, or maintenance. Include your source, fields, and cadence for a useful first reply.';
+  'Contact laisidata about a custom scraper, an audit, Apify Store packaging, or maintenance. Include your source, fields, and cadence for a useful first reply.';
 ---
 
 <BaseLayout title="Contact" description={description}>
@@ -13,7 +13,7 @@ const description =
       <p class="eyebrow">Contact</p>
       <h1>Tell us what you need to extract.</h1>
       <p>
-        A useful first message includes the target source, the fields you need, how often the actor
+        A useful first message includes the target source, the fields you need, how often the scraper
         should run, and what the data feeds into. We will reply with questions, a feasibility view,
         and a suggested next step.
       </p>
@@ -62,7 +62,7 @@ const description =
         <ul class="check-list">
           <li><Icon name="check" size={16} /> The source and two or three example URLs</li>
           <li><Icon name="check" size={16} /> The fields you need from each item</li>
-          <li><Icon name="check" size={16} /> How often the actor should run</li>
+          <li><Icon name="check" size={16} /> How often the scraper should run</li>
         </ul>
         <ul class="check-list">
           <li><Icon name="check" size={16} /> Whether the data is public or requires authorized access</li>
@@ -82,7 +82,7 @@ const description =
 
       <div class="faq">
         <details>
-          <summary>Can you work on an actor someone else built?</summary>
+          <summary>Can you work on a scraper someone else built?</summary>
           <p>
             Yes. We start with a review of the current behavior and code, then propose either a
             targeted fix or a refactor. If the existing code is not worth salvaging, we will say so
@@ -90,25 +90,36 @@ const description =
           </p>
         </details>
         <details>
-          <summary>Do you publish actors to the Apify Store?</summary>
+          <summary>Do you publish scrapers on the Apify Store?</summary>
           <p>
             We can prepare the technical package and listing copy, including input descriptions,
-            defaults, and sample output. Store review and pricing decisions remain with you and
-            Apify.
+            defaults, and sample output. We also publish our own public actor, Amazon Reviews
+            Scraper. Store review and pricing decisions remain with you and Apify.
+          </p>
+        </details>
+        <details>
+          <summary>Do you have public scrapers we can use today?</summary>
+          <p>
+            Yes. Our public products are listed on the Apify Store. The flagship is{' '}
+            <a
+              href="https://apify.com/laisidata/amazon-reviews-scraper"
+              target="_blank"
+              rel="noreferrer">Amazon Reviews Scraper</a
+            >; see <a href="/products/">Products</a> for details.
           </p>
         </details>
         <details>
           <summary>Can you collect data behind a login?</summary>
           <p>
             Only where you have authorization to access the data and the source's terms allow the
-            use. We do not build actors that bypass access controls, paywalls, or anti-bot
+            use. We do not build scrapers that bypass access controls, paywalls, or anti-bot
             protections.
           </p>
         </details>
         <details>
           <summary>Do you offer ongoing maintenance?</summary>
           <p>
-            Yes, scoped per actor. Response windows, included changes, and escalation paths are
+            Yes, scoped per scraper. Response windows, included changes, and escalation paths are
             agreed in writing before support begins.
           </p>
         </details>

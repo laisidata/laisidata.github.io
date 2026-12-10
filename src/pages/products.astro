@@ -1,0 +1,226 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import Cta from '../components/Cta.astro';
+
+const description =
+  'Public Apify Actors from laisidata, including Amazon Reviews Scraper for structured Amazon review data by ASIN and marketplace.';
+
+const actorUrl = 'https://apify.com/laisidata/amazon-reviews-scraper';
+const profileUrl = 'https://apify.com/laisidata';
+---
+
+<BaseLayout title="Products" description={description}>
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Products</p>
+      <h1>Public scrapers, running on Apify.</h1>
+      <p>
+        We publish and maintain our own actors on the Apify Store. They use the same input
+        contracts, structured datasets, and operational logging we apply to custom client work.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href={actorUrl} target="_blank" rel="noreferrer">
+          Open Amazon Reviews Scraper <Icon name="arrow" size={18} />
+        </a>
+        <a class="btn btn-outline" href={profileUrl} target="_blank" rel="noreferrer">
+          See our Apify profile
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="amazon-reviews-scraper">
+    <div class="container split">
+      <div class="section-head">
+        <p class="eyebrow">Featured actor</p>
+        <h2>Amazon Reviews Scraper.</h2>
+        <p>
+          Collect structured Amazon product reviews by ASIN and marketplace. Built for review
+          monitoring, competitor research, sentiment analysis, and catalog enrichment.
+        </p>
+        <p>
+          Supports 20+ Amazon marketplaces, up to 100 ASINs per run, and filters for star rating,
+          verified purchases, keywords, and media.
+        </p>
+        <ul class="check-list">
+          <li><Icon name="check" size={16} /> Review text, rating, author, date, and verification status</li>
+          <li><Icon name="check" size={16} /> Helpful votes, Vine flag, images / videos, ASIN, and country code</li>
+          <li><Icon name="check" size={16} /> Dataset rows plus a per-ASIN run summary in the OUTPUT store</li>
+          <li><Icon name="check" size={16} /> JSON export through the Apify Dataset and API</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href={actorUrl} target="_blank" rel="noreferrer">
+            Open on Apify <Icon name="arrow" size={17} />
+          </a>
+          <a class="btn btn-outline" href="#sample-output">See sample output</a>
+        </div>
+      </div>
+
+      <aside class="product-panel">
+        <div class="product-panel-head">
+          <span class="card-icon"><Icon name="package" size={21} /></span>
+          <div>
+            <p class="label-small">Apify Store</p>
+            <h3>Amazon Reviews Scraper</h3>
+          </div>
+        </div>
+        <dl class="fact-list">
+          <div><dt>Input</dt><dd>ASINs, marketplace, pages, filters</dd></div>
+          <div><dt>Output</dt><dd>Review rows + run summary</dd></div>
+          <div><dt>Coverage</dt><dd>20+ Amazon marketplaces</dd></div>
+          <div><dt>Access</dt><dd>Public actor on Apify</dd></div>
+          <div><dt>Pricing</dt><dd>Usage-based on Apify</dd></div>
+        </dl>
+        <a class="card-link" href={actorUrl} target="_blank" rel="noreferrer">
+          View the listing <Icon name="arrow" size={16} />
+        </a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section--surface" id="sample-output">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Output</p>
+        <h2>Structured output, not a page dump.</h2>
+        <p>
+          Every review is one dataset row. A separate run summary tracks counts and errors per
+          ASIN, so a partial run is visible instead of silent.
+        </p>
+      </div>
+
+      <div class="spec-grid">
+        <div class="spec-card" aria-label="Example dataset row">
+          <div class="spec-top">
+            <span class="spec-file"><i class="spec-dot"></i> dataset item</span>
+            <span class="spec-tag">example</span>
+          </div>
+          <pre><code><span class="tok-punc">&#123;</span>
+  <span class="tok-key">"asin"</span><span class="tok-punc">:</span> <span class="tok-str">"B0DMT42TFS"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"rating"</span><span class="tok-punc">:</span> <span class="tok-num">5</span><span class="tok-punc">,</span>
+  <span class="tok-key">"header"</span><span class="tok-punc">:</span> <span class="tok-str">"Example review title"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"content"</span><span class="tok-punc">:</span> <span class="tok-str">"Example review text."</span><span class="tok-punc">,</span>
+  <span class="tok-key">"author"</span><span class="tok-punc">:</span> <span class="tok-str">"Example reviewer"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"date"</span><span class="tok-punc">:</span> <span class="tok-str">"2025-01-15"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"is_verified"</span><span class="tok-punc">:</span> <span class="tok-bool">true</span><span class="tok-punc">,</span>
+  <span class="tok-key">"is_amazon_vine"</span><span class="tok-punc">:</span> <span class="tok-bool">false</span><span class="tok-punc">,</span>
+  <span class="tok-key">"helpful_count"</span><span class="tok-punc">:</span> <span class="tok-num">12</span><span class="tok-punc">,</span>
+  <span class="tok-key">"country_code"</span><span class="tok-punc">:</span> <span class="tok-str">"US"</span>
+<span class="tok-punc">&#125;</span></code></pre>
+          <div class="spec-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            one review per dataset item
+          </div>
+        </div>
+
+        <div class="spec-card" aria-label="Example run summary">
+          <div class="spec-top">
+            <span class="spec-file"><i class="spec-dot"></i> OUTPUT / run summary</span>
+            <span class="spec-tag">example</span>
+          </div>
+          <pre><code><span class="tok-punc">&#123;</span>
+  <span class="tok-key">"count"</span><span class="tok-punc">:</span> <span class="tok-num">132</span><span class="tok-punc">,</span>
+  <span class="tok-key">"asin_count"</span><span class="tok-punc">:</span> <span class="tok-num">3</span><span class="tok-punc">,</span>
+  <span class="tok-key">"asins"</span><span class="tok-punc">:</span> [<span class="tok-str">"B0DMT42TFS"</span>, <span class="tok-str">"B09XYZ1234"</span>, <span class="tok-str">"B08ABCDEF1"</span>]<span class="tok-punc">,</span>
+  <span class="tok-key">"country"</span><span class="tok-punc">:</span> <span class="tok-str">"US"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"domain"</span><span class="tok-punc">:</span> <span class="tok-str">"www.amazon.com"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"error"</span><span class="tok-punc">:</span> <span class="tok-str">"partial"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"message"</span><span class="tok-punc">:</span> <span class="tok-str">"1 of 3 ASINs failed"</span>
+<span class="tok-punc">&#125;</span></code></pre>
+          <div class="spec-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            counts and errors for the whole run
+          </div>
+        </div>
+      </div>
+
+      <div class="note">
+        The payloads above are illustrative examples of the actor's schema, not live results.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Use cases</p>
+        <h2>What teams use it for.</h2>
+        <p>
+          The actor is designed for recurring review collection, not a single manual export. The
+          output is meant to feed a dashboard, a warehouse, or an analysis job.
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <article class="service-card">
+          <span class="card-icon"><Icon name="activity" size={21} /></span>
+          <h3>Review monitoring</h3>
+          <p>
+            Track new reviews for a set of ASINs and route them into alerting, a dashboard, or a
+            downstream analysis workflow.
+          </p>
+        </article>
+        <article class="service-card">
+          <span class="card-icon"><Icon name="database" size={21} /></span>
+          <h3>Competitor research</h3>
+          <p>
+            Compare review volume and content across products and marketplaces with a consistent
+            row schema.
+          </p>
+        </article>
+        <article class="service-card">
+          <span class="card-icon"><Icon name="layers" size={21} /></span>
+          <h3>Sentiment &amp; catalog enrichment</h3>
+          <p>
+            Feed review text, ratings, and metadata into sentiment analysis, product catalogs, or
+            internal search.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--surface">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">More from laisidata</p>
+        <h2>One public product, more in the Store.</h2>
+        <p>
+          Our complete public portfolio is listed on our Apify profile. Private client work stays
+          private; this page only covers products you can use today.
+        </p>
+      </div>
+
+      <div class="card-grid card-grid--two">
+        <article class="service-card">
+          <span class="card-icon"><Icon name="package" size={21} /></span>
+          <h3>See the full portfolio</h3>
+          <p>
+            Other public actors are listed on our Apify profile. Each listing includes its own input
+            schema, output schema, pricing, and run examples.
+          </p>
+          <a class="card-link" href={profileUrl} target="_blank" rel="noreferrer">
+            Open the Apify profile <Icon name="arrow" size={16} />
+          </a>
+        </article>
+        <article class="service-card">
+          <span class="card-icon"><Icon name="code" size={21} /></span>
+          <h3>Commission a custom scraper</h3>
+          <p>
+            Need a source that is not a public product? We scope and build custom scrapers, packaged
+            as Apify Actors, with the same output and reliability standards.
+          </p>
+          <a class="card-link" href="/contact/">
+            Discuss a scraper <Icon name="arrow" size={16} />
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <Cta
+    title="Need a scraper for a different source?"
+    body="Tell us what you need to extract, how often, and where the data goes. We will reply with feasibility questions and a suggested scope."
+  />
+</BaseLayout>

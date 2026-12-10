@@ -4,18 +4,17 @@ import Icon from '../components/Icon.astro';
 import Cta from '../components/Cta.astro';
 
 const description =
-  'laisidata is an independent studio focused on Apify Actor development, crawler reliability, dataset contracts, and long-term maintenance.';
+  'laisidata is an independent web scraping studio that publishes public Apify Actors, including Amazon Reviews Scraper, and builds custom scrapers for teams that need reliable data.';
 ---
 
 <BaseLayout title="About" description={description}>
   <section class="page-hero">
     <div class="container">
       <p class="eyebrow">About laisidata</p>
-      <h1>A focused studio for Apify work.</h1>
+      <h1>A scraping studio with products in the Store.</h1>
       <p>
-        laisidata is an independent development studio that builds and maintains Apify Actors. We
-        work on the narrow problem of turning public web sources into dependable, structured datasets
-        on the Apify platform.
+        laisidata is an independent web scraping studio. We build and maintain scrapers, publish our
+        own products on the Apify Store, and take on custom scraping work.
       </p>
     </div>
   </section>
@@ -24,22 +23,32 @@ const description =
     <div class="container about-grid">
       <div class="prose">
         <p>
-          Rather than general web development, we stay close to the Actor lifecycle: input design,
-          crawler architecture, dataset contracts, Store packaging, and maintenance.
+          Our flagship public product is{' '}
+          <a
+            href="https://apify.com/laisidata/amazon-reviews-scraper"
+            target="_blank"
+            rel="noreferrer">Amazon Reviews Scraper</a
+          >, available on Apify. It collects structured Amazon reviews by ASIN and marketplace, with
+          filters, a stable dataset schema, and a per-ASIN run summary.
         </p>
         <p>
-          Actors fail in specific ways. Selectors change. Sessions expire. Pages render late. Runs
+          The same standards apply to custom builds: reverse engineering, browser automation, proxy
+          and session strategy, and output contracts that survive real runs.
+        </p>
+        <p>
+          Scrapers fail in specific ways. Selectors change. Sessions expire. Pages render late. Runs
           time out. Datasets drift. We spend our time on those problems, which is why we focus instead
           of taking every web project that comes in.
         </p>
         <p>
-          We prefer a small, inspectable scope over a large promise. If a source cannot be extracted
+          We prefer a small, inspectable scope over a large promise. If a source cannot be scraped
           within its terms, or the expected output cannot be made stable, we say so before a build
           starts.
         </p>
         <p>
-          Engagements are written, deliverables are explicit, and the code is handed over with the
-          context needed to maintain it.
+          The studio is led by a scraping and automation engineer with eight years of experience
+          building data pipelines for complex websites. laisidata also participates in the Apify
+          affiliate program.
         </p>
       </div>
 
@@ -48,7 +57,7 @@ const description =
           <h3>Write for the next maintainer</h3>
           <p>
             Readable modules, typed data shapes, and comments only where the logic is not obvious.
-            The person who inherits the actor should not need a call to understand it.
+            The person who inherits the scraper should not need a call to understand it.
           </p>
         </article>
         <article class="principle">
@@ -62,7 +71,7 @@ const description =
           <h3>Respect the source</h3>
           <p>
             Public data, site terms, and rate limits are part of scoping, not an afterthought. We do
-            not build actors to bypass access controls or anti-bot protections.
+            not build scrapers to bypass access controls or anti-bot protections.
           </p>
         </article>
         <article class="principle">
@@ -82,14 +91,14 @@ const description =
         <p class="eyebrow">Tooling</p>
         <h2>The stack we use.</h2>
         <p>
-          We choose tools that fit the source and the maintenance plan, not a preferred framework.
-          Most actors use the Apify SDK with Crawlee; browser-heavy sources use Playwright or
-          Puppeteer.
+          Most scrapers use the Apify SDK with Crawlee; browser-heavy sources use Playwright or
+          Puppeteer. Outputs land in Apify Datasets and can be delivered through the API or webhooks.
         </p>
         <div class="stack">
+          <span>Python</span>
+          <span>Node.js</span>
           <span>TypeScript</span>
           <span>JavaScript</span>
-          <span>Python</span>
           <span>Apify SDK</span>
           <span>Crawlee</span>
           <span>Playwright</span>
@@ -98,7 +107,6 @@ const description =
           <span>GitHub Actions</span>
           <span>Apify API</span>
           <span>Webhooks</span>
-          <span>REST APIs</span>
         </div>
       </div>
 
@@ -121,7 +129,7 @@ const description =
           <h3>Built to be handed over</h3>
           <p>
             Documentation, repository access, and a walkthrough are part of the deliverable. You are
-            not locked in to keep the actor running.
+            not locked in to keep the scraper running.
           </p>
         </article>
       </div>
